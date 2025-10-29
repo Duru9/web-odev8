@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body {
+background-color: #fff;
+color: #2b0b3f;
+}
+.header {
+    background-color: #2b0b3f;
+    color: white;
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+.logo span {
+    color: #00ff9d;
+}
+.apply-link {
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid white;
+    font-size: 0.9rem;
+}
+.hero {
+    background-color: #2b0b3f;
+    color: white;
+    text-align: center;
+    padding: 80px 10% 60px;
+    position: relative;
+}
+.hero h1 {
+    font-size: 2.5rem;
+    line-height: 1.3;
+}
+.hero.btn {
+    background-color: #00ff9d;
+    color: #2b0b3f;
+    text-decoration: none;
+    padding: 12px 25px;
+    display: inline-block;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+.hero-img {
+    width: 280px;
+    margin-top: 40px;
+}
+.features {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 80px 10%;
+    background-color: #f9f7fc;
+}
+.feature h3 {
+    border: 1px solid #2b0b3f;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    display: inline-flex;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+.feature h2 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+.cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 10%;
+    background-color: #fff;
+}
+.cta-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin-right: 40px;
+}
+.cta-text {
+    background-color: #2b0b3f;
+    color: white;
+    padding: 40px;
+    border-radius: 10px;
+    max-width: 400px;
+}
+.cta-text.btn {
+    background-color: #00ff9d;
+    color: #2b0b3f;
+    text-decoration: none;
+    padding: 10px 20px;
+    display: inline-block;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+.footer {
+    text-align: center;
+    padding: 50px 10%;
+    background-color: #fff;
+}
+.footer.logo span {
+    color: #00ff9d;
+}
+.socials a {
+    margin: o 10px;
+    font-size: 1.2rem;
+    text-decoration: none;
+}
